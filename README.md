@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GABE880413MVZRRL08
+GABE880413MVZRRL08
